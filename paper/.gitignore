@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pth
+results/
+results_strain/
+*.DS_Store
